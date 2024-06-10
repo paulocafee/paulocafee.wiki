@@ -1,6 +1,6 @@
 ## Atividades
 ### PHP
-- [Laço de repetição](https://github.com/paulowh/paulowh/wiki/Lista-de-atividades-(La%C3%A7o-de-Repeti%C3%A7%C3%A3o))
+- [Laço de repetição](https://github.com/paulowh/paulowh/wiki/PHP)
 
 ### Logica de Programação
 - [Laço de repetição (Lista)](https://github.com/paulowh/paulowh/wiki/Lista-de-atividades-(La%C3%A7o-de-Repeti%C3%A7%C3%A3o))
