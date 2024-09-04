@@ -3,7 +3,12 @@
 - [Laço de repetição](https://github.com/paulowh/paulowh/wiki/PHP)
 
 ### Logica de Programação
-- [Laço de repetição (Lista)](https://github.com/paulowh/paulowh/wiki/Lista-de-atividades-(La%C3%A7o-de-Repeti%C3%A7%C3%A3o))
-  - [Laço de repetição Fácil](https://github.com/paulowh/paulowh/wiki/Lista-de-atividades-(La%C3%A7o-de-Repeti%C3%A7%C3%A3o)#n%C3%ADvel-f%C3%A1cil)
-  - [Laço de repetição Médio](https://github.com/paulowh/paulowh/wiki/Lista-de-atividades-(La%C3%A7o-de-Repeti%C3%A7%C3%A3o)#n%C3%ADvel-m%C3%A9dio)
-  - [Laço de repetição  Desafio](https://github.com/paulowh/paulowh/wiki/Lista-de-atividades-(La%C3%A7o-de-Repeti%C3%A7%C3%A3o)#n%C3%ADvel-desafio)
+- O Essencial para aprender
+  - [JavaScript](JavaScript)
+- Exercícios logica de programação
+  > Cada lista contem 3 níveis: fácil, médio e difícil
+  - [Condições](Atividade_Condição)
+  - [Laços](Atividade_Laço)
+  - [Atividade Extra](Atividade_Desafio)
+- Exercícios back-end
+  - [Consulta Banco de Dados](Atividade_ConsultaBancoDados)

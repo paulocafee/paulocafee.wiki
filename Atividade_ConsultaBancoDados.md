@@ -3,30 +3,20 @@
 ### Atividade 1
 
 1. Crie um formulário com os gêneros dos filmes esse formulário deve possuir apenas opções com o **radio button** ao selecionar uma das opções e enviar com o PHP você deve exibir qual foi a opção marcada:
-```
-Se eu selecionar Ação e clicar em enviar:
-
-Você escolheu o gênero Ação
-
-```
+- Se eu selecionar Ação e clicar em enviar: ***resultado esperado***  `Você escolheu o gênero Ação`
 ***
 
-2. Crie um formulário com os gêneros dos filmes esse formulário deve possuir apenas opções com o **checkbox** ao selecionar uma das opções (ou mais que uma  e enviar com o _PHP _ você deve exibir qual foi as opções marcadas:
-```
-Se eu selecionar Ação, aventura e ficção ao clicar em enviar:
-
-Você escolheu o gênero Ação, aventura e ficção
-
-```
+2. Crie um formulário com os gêneros dos filmes esse formulário deve possuir apenas opções com o **checkbox** ao selecionar uma das opções (ou mais que uma  e enviar com o _PHP_ você deve exibir qual foi as opções marcadas:
+- Se eu selecionar Ação, aventura e ficção ao clicar em enviar: ***resultado esperado*** `Você escolheu o gênero Ação, aventura e ficção`
 ***
-3. No formulário do **radio button**, agora deve trazer em formato de _TABELA_ os resultados referente a escolha do usuário  
 
+3. No formulário do **radio button**, agora deve trazer em formato de *TABELA* os resultados referente a escolha do usuário  
 ***
-4. No formulário do **checkbox**, agora deve trazer em formato de _TABELA_ os resultados referente as escolhas do usuário
 
+4. No formulário do **checkbox**, agora deve trazer em formato de *TABELA* os resultados referente as escolhas do usuário
 ***
+
 5. **(desafio)** Crie um input que consulte a tabela de dados, nessa consulta pode ser procurado pelo nome do filme, nome do artista, ano de lançamento do filme ou ano de nascimento do artista 
-
 
 ``` sql
 -- Tabela com os dados do filme
