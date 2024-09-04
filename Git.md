@@ -20,3 +20,5 @@
 6. Após a clonagem abra o repositório no [VsCode](https://code.visualstudio.com/)
 
 ![image](https://github.com/user-attachments/assets/e500adea-61a3-4536-a77a-65ae5ad80ac5)
+![alt text](image.png)
+![alt text](./img/image.png)
