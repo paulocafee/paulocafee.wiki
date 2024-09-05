@@ -19,3 +19,4 @@
     git checkout {nome-da-branch}
     ```
 6. Após a clonagem abra o repositório no [VsCode](https://code.visualstudio.com/)
+extensão
