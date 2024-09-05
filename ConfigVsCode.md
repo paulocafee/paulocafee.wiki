@@ -38,14 +38,14 @@ As melhore para o uso geral da ferramenta
 <img src="./img/indentRainbow.png" alt="indent-rainbow" width="450"/>
 
 > ***ps.*** essa combinação fica boa apenas no tema escuro devido as cores padrões
-    
+
 ### HTML/CSS/JS
 
 Aqui vou listar as que eu uso para o nosso querido front-end
 
 - HTML CSS Support
     > Vamos começar com o clássico, o nosso dia a dia vamos repetir muitas TAGS essa extensão vai nos ajudar no auto complete, ele vai ter um suporte amplo tanto no HTML quanto no CSS
- 
+
 <img src="./img/htmlCSSSupport.png" alt="HTML CSS Support" width="450"/>
 
 
