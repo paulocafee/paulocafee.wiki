@@ -1,4 +1,3 @@
-# Acordo de colaboração
 > Durante nossas aulas iremos desenvolver muitos códigos, e por isso precisamos criar alguns acordos por isso desenvolvi esse padrão para podemos nos ajudar internamente
 
 
