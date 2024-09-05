@@ -32,16 +32,16 @@
     ```git 
         git add .
     ```
-> Este comando adiciona todas as alterações feitas no seu diretório de trabalho. Caso queira subir apenas um arquivo ou pasta troque o `.` pelo nome do arquivo ou pasta
+    > Este comando adiciona todas as alterações feitas no seu diretório de trabalho. Caso queira subir apenas um arquivo ou pasta troque o `.` pelo nome do arquivo ou pasta
 
 3. **Fazer o commit das alterações:**
     ```git
         git commit -m "Descrição das alterações"
     ```
-> Este comando cria um commit com uma mensagem descritiva sobre as alterações feitas.
+    > Este comando cria um commit com uma mensagem descritiva sobre as alterações feitas.
 
 4. **Enviar as alterações para o repositório remoto:**
     ```git
         git push origin main
     ```
-> Este comando envia as alterações do seu repositório local para o repositório remoto..
+    > Este comando envia as alterações do seu repositório local para o repositório remoto..
