@@ -1,8 +1,7 @@
-
-## Extensões VSCode
+# Extensões VSCode
 > Bom dia, boa tarde e boa noite, vocês sabem que eu não sou muito fã de extensões no VsCode mas tenho que admitir que tem algumas que nos ajuda bastante no dia a dia, aqui eu separei as extensões que eu achei mais interessante para usar nessa ferramenta maravilhosa
 
-### Geral
+## Geral
 
 As melhore para o uso geral da ferramenta
 
@@ -39,7 +38,7 @@ As melhore para o uso geral da ferramenta
 
 > ***ps.*** essa combinação fica boa apenas no tema escuro devido as cores padrões
 
-### HTML/CSS/JS
+## HTML/CSS/JS
 
 Aqui vou listar as que eu uso para o nosso querido front-end
 
@@ -73,7 +72,7 @@ Aqui vou listar as que eu uso para o nosso querido front-end
 <img src="./img/BootstrapIntelliSense.png" alt="Bootstrap IntelliSense" width="450"/>
 
 
-### PHP
+## PHP
 
 Vamos listar as melhores para o nosso querido back-end
 

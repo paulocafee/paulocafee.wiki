@@ -1,6 +1,4 @@
-## Atividade Consulta Banco de Dados
-
-### Atividade 1
+# Atividade 1
 
 1. Crie um formulário com os gêneros dos filmes esse formulário deve possuir apenas opções com o **radio button** ao selecionar uma das opções e enviar com o PHP você deve exibir qual foi a opção marcada:
 - Se eu selecionar Ação e clicar em enviar: ***resultado esperado***  `Você escolheu o gênero Ação`

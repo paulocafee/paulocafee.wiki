@@ -1,8 +1,8 @@
-# O tal do JavaScript
+> O tal do JavaScript
 
 Em 1995, Brendan Eich, um funcionário da Netscape, criou o JavaScript. Originalmente concebida como uma linguagem de script para websites, ela complementava o uso de Java em aplicações web mais complexas. No entanto, sua integração com páginas web e suporte nativo nos navegadores a tornaram mais popular que o Java no **frontend web**.
 
-## Essenciais
+# Essenciais
 
 No JavaScript para criar um comentário de apenas uma linha utilizamos 2 barras `\\` e para comentar em múltiplas linhas utilizamos barra asterisco para iniciar e asterisco barra para finalizar `\* *\`
 
@@ -14,7 +14,7 @@ No JavaScript para criar um comentário de apenas uma linha utilizamos 2 barras 
     */
 ```
 
-### Tipos de variáveis
+## Tipos de variáveis
 
 No javaScript não precisamos declarar o tipo de variável que vamos utilizar, mas é sempre bom entender quais são os tipos de variáveis primitivas no javascript
 
@@ -25,9 +25,9 @@ No javaScript não precisamos declarar o tipo de variável que vamos utilizar, m
     true        // a palavra true é uma das palavras reservadas do sistema ele significa 'verdade' o tipo do dado dele é o booleano ele nos retorna apenas um resultado de verdadeiro(true) ou falso(false)
 ```
 
-## Operadores
+# Operadores
 
-### Operador de atribuição
+## Operador de atribuição
 >Os operadores de atribuição é utilizado para atribuir valores a variáveis.
 
 ```javascript
@@ -37,7 +37,7 @@ No javaScript não precisamos declarar o tipo de variável que vamos utilizar, m
     ativo = true
 ```
 
-### Operadores aritméticos
+## Operadores aritméticos
 >Os operadores aritméticos usam valores numéricos (literais ou variáveis) como seus operandos e retornam um único valor numérico.
 
 ```javascript
@@ -48,7 +48,7 @@ No javaScript não precisamos declarar o tipo de variável que vamos utilizar, m
     3 % 2 = 1   //  resto da divisão (conhecido também como modulo)
 ```
 
-### Operadores relacionais
+## Operadores relacionais
 >Um operador de comparação compara seus operandos e retorna um valor com base na veracidade da comparação.`Boolean`
 
 ```javascript
@@ -71,7 +71,7 @@ Os operadores relacionais sempre vai nos retornar um resultado `Boolean` ou seja
     10 != 10 // false
 ```
 
-### Operadores Lógicos Binários
+## Operadores Lógicos Binários
 > Operadores lógicos são normalmente usados com boolean (logical) valores, e quando eles são, eles retornam um valor Boolean.
 
 
@@ -89,7 +89,7 @@ Os operadores lógicos é utilizados para termos 2 ou mais condições de valida
     //Nesse caso deu verdadeiro porque uma das afirmações é verdadeira
 ```
 
-## Leitura Adicional
+# Leitura Adicional
 O [Mozilla Developer Network](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript) dispõe de uma excelente documentação sobre Javascript e seu uso nos browsers. E mais, é uma wiki, portanto conforme você vai aprendendo, mais você pode ir ajudando os outros compartilhando do seu conhecimento.
 
 [Uma re-introdução do JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Language_overview) pela MDN cobre muito dos conceitos abordados aqui em mais detalhes. Este guia fala somente sobre a linguagem JavaScript em si; se você quiser aprender mais sobre e como usar o JavaScript em páginas na web, comece aprendendo sobre Document Object Model

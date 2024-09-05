@@ -1,7 +1,7 @@
-# Atividade de fixação
-> Utilize essa lista para fixar os conhecimentos adquiridos até o momento.
+# Lista de atividades 
+O Objetivo dessa lista é utilizar é praticar os conceitos de laços de repetição
 ***
-### Fácil
+## Fácil
 1. Escreva um programa que exiba "Hello, World!" no console.
 1. Crie uma função que receba dois números e retorne a soma deles.
 1. Escreva um programa que peça ao usuário para digitar seu nome e exiba uma mensagem de boas-vindas.
@@ -33,7 +33,7 @@
 1. Faça uma função que retorne o cubo de um número.
 1. Crie um programa que peça ao usuário para digitar uma palavra e exiba quantas vogais há nessa palavra.
 ***
-### Médio
+## Médio
 1. Escreva um programa que peça ao usuário para digitar vários números e exiba a soma deles. A entrada de dados termina quando o usuário digitar 0.
 1. Crie uma função que receba um array de números e retorne um novo array contendo apenas os números pares.
 1. Faça um programa que peça ao usuário para digitar uma palavra e exiba a quantidade de letras maiúsculas e minúsculas.
@@ -55,7 +55,7 @@
 1. Escreva um programa que peça ao usuário para digitar um número e exiba a soma de todos os números ímpares até esse número.
 1. Crie uma função que receba um array de strings e retorne um novo array contendo apenas as strings que começam com uma vogal.
 ***
-### Difícil
+## Difícil
 1. Crie uma página HTML que exiba um formulário com campos para nome, email e mensagem. Use JavaScript para validar que todos os campos foram preenchidos antes de enviar o formulário.
 1. Escreva um programa que consulte uma API pública (como a de piadas ou a de clima) e exiba os dados retornados na página HTML.
 1. Crie uma página HTML com um botão que, quando clicado, adiciona um novo item a uma lista. Use JavaScript para manipular o DOM.

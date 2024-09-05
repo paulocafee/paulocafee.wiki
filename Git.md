@@ -1,4 +1,3 @@
-# GIT
 > necessário somente o necessário o extraordinário é demais
 
 ## Instalando o GIT

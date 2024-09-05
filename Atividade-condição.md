@@ -1,11 +1,12 @@
-# Lista de Exercícios de Lógica com Condições (if, else, switch)
+# Lista de atividades 
+O Objetivo dessa lista é utilizar é praticar os conceitos de laços de repetição
 
-### Fácil
+## Fácil
 1. Escreva um programa que verifique se um número fornecido pelo usuário é positivo, negativo ou zero.
 2. Crie um programa que leia a idade de uma pessoa e informe se ela é maior de idade (18 anos ou mais) ou menor de idade.
 3. Escreva um programa que verifique se um número fornecido pelo usuário é par ou ímpar.
 
-### Intermediário
+## Intermediário
 4. Crie um programa que leia três números e determine qual é o maior.
 5. Escreva um programa que verifique se uma letra fornecida pelo usuário é uma vogal ou uma consoante.
 6. Faça um programa que leia a nota de um aluno e informe se ele está aprovado (nota maior ou igual a 7), em recuperação (nota entre 5 e 7) ou reprovado (nota menor que 5).
@@ -17,14 +18,14 @@
 12. Faça um programa que verifique se um triângulo é equilátero, isósceles ou escaleno com base nos comprimentos de seus lados.
 13. Crie um programa que simule um jogo de adivinhação, onde o usuário tem que adivinhar um número entre 1 e 100 gerado aleatoriamente pelo programa, com dicas de "maior" ou "menor" após cada palpite.
 
-### Desafio
+## Desafio
 14. Crie um programa que resolva a equação quadrática (ax² + bx + c = 0) e informe as raízes, se existirem.
 15. Escreva um programa que leia uma data (dia, mês, ano) e verifique se é uma data válida.
 16. Crie um programa que simule um caixa eletrônico e dê o troco em notas (R$100, R$50, R$20, R$10, R$5, R$2, R$1).
 17. Escreva um programa que leia uma senha e permita até três tentativas para acertar. Caso contrário, bloqueie o acesso.
 18. Crie um programa que simule um sistema de avaliação de filmes, onde o usuário pode dar uma nota de 1 a 5 para um filme e o programa calcula a média das notas e verifica se o filme está bem avaliado (média maior ou igual a 3).
 
-### Extras
+## Extras
 
 1. Escreva um programa que converta uma temperatura de Celsius para Fahrenheit e vice-versa.
 2. Crie um programa que leia três números e os exiba em ordem crescente.

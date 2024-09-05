@@ -1,4 +1,4 @@
-### Atividade de laço em PHP
+# Atividade de laço em PHP
 1. Crie uma lista de informações contendo o modelo, cor, placa, ano, marca, quantidade de portas, tipo (Automóvel, Ciclomotor, Motocicleta...) de veículos, preencha essa lista com ao menos 20 modelo de veículos 
 
 2. Utilizando o laço em PHP crie uma tabela usando essas informações

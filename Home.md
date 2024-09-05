@@ -9,7 +9,7 @@ Vamos começar pelo começo, para começar a trabalhar com programação devemos
 Vamos aprender o necessário para clonar e subir alterações no nosso GitHub. Como bons programadores que somos, vamos fazer esse processo através da linha de comando. 😄 como já dizia Mogli, vamos utilizar o necessário somente o necessário do [GIT](Git)
 
 ## Acordo de Colaboração
-Bem, isso que vou sugerir não é uma regra rígida, mas é interessante seguirmos alguns padrões para facilitar a leitura do código. Isso funciona principalmente para manter um padrão e facilitar futuras manutenções. Por isso, criei um [acordo de colaboração](Acordo_Colaboração) com pequenas regras para manter o mesmo padrão entre as turmas.
+Bem, isso que vou sugerir não é uma regra rígida, mas é interessante seguirmos alguns padrões para facilitar a leitura do código. Isso funciona principalmente para manter um padrão e facilitar futuras manutenções. Por isso, criei um [acordo de colaboração](Acordo-de-colaboração) com pequenas regras para manter o mesmo padrão entre as turmas.
 
 ## Navegação
 Tudo que precisamos saber para começar a trabalhar com o [JavaScript](JavaScript)
