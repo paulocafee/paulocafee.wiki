@@ -13,6 +13,5 @@
   - [Condições](Atividade_Condição)
   - [Laços](Atividade_Laço)
   - [Atividade Extra](Atividade_Desafio)
-
 - Exercícios back-end
   - [Consulta Banco de Dados](Atividade_ConsultaBancoDados)
