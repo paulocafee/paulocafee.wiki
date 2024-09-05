@@ -9,7 +9,6 @@
 
 ***
 ### Se desafie
-
 - Exercícios logica de programação
   - [Condições](Atividade_Condição)
   - [Laços](Atividade_Laço)
