@@ -1,13 +1,13 @@
 ## Atividades
 ### PHP
 - [Laço de repetição](PHP)
-
 ***
+
 ### Logica de Programação
 - O Essencial para aprender
   - [JavaScript](JavaScript)
-
 ***
+
 ### Se desafie
 - Exercícios logica de programação
   - [Condições](Atividade_Condição)
