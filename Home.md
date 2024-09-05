@@ -16,3 +16,22 @@ Tudo que precisamos saber para começar a trabalhar com o [JavaScript](JavaScrip
 
 ## Desafio
 Se desafie e tente fazer algumas atividades [extras](Atividade_Desafio)
+
+
+## Desafios
+> Separei algumas atividades para que vocês se desafiem um pouco, separei ele por categorias
+
+### PHP
+- [Laço de repetição](PHP)
+
+### Logica de Programação
+- O Essencial para aprender
+  - [JavaScript](JavaScript)
+
+### Se desafie
+- Exercícios logica de programação
+  - [Condições](Atividade_Condição)
+  - [Laços](Atividade_Laço)
+  - [Atividade Extra](Atividade_Desafio)
+- Exercícios back-end
+  - [Consulta Banco de Dados](Atividade_ConsultaBancoDados)
