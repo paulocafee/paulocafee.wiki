@@ -2,7 +2,7 @@
 
 
 ## Nomes Variáveis 
-Os nomes de variáveis pode ser criada de algumas formas, esses nomes pode ser usado para se referir, aqui vamos listar os tipos de padrões e onde usar cada uma delas.
+Os nomes de variáveis podem ser criados de várias formas. Esses nomes podem ser usados para se referir a diferentes elementos no código. Aqui vamos listar os tipos de padrões e onde usar cada um deles.
 
 Na programação nos temos alguns padrões de nomes eles são: `snake case, camel case, pascal case e kebab case`
 
