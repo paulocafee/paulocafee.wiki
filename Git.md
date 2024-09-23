@@ -18,11 +18,7 @@
     ```git
     git clone link-repositório
     ```
-3. Altere a branch para a UC que desejar
-    ```git
-    git checkout {nome-da-branch}
-    ```
-4. Após a clonagem abra o repositório no [VsCode](https://code.visualstudio.com/)
+3. Após a clonagem abra o repositório no [VsCode](https://code.visualstudio.com/)
 
 ## Como subir alterações no repositório  
 1. Abra o **terminal** na pasta do seu projeto atual, caso esteja utilizando o visual studio code utilize o atalho `Ctrl+J` ele vai abrir um **terminal** já na pasta do projeto
