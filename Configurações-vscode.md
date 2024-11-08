@@ -18,7 +18,6 @@ As melhore para o uso geral da ferramenta
 - JetBrains Icon Theme
     > Essa extensão vai dar uma cara mais bonita para as suas pastas, no mercado existe outras até mais popular como o `material icons`, mas particularmente prefiro essa.
 
-![](./img/image-3.png)
 <img src="./img/jetBrainsIcon.png" alt="JetBrains Icon Theme" width="450"/>
 
 | Antes do JetBrains Icon Theme | Depois do JetBrains Icon Theme |
