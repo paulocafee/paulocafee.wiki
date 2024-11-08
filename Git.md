@@ -14,6 +14,7 @@
 
 1. Source Control
 <img src="./img/vscode/vsCode.png" alt="Opção de clonagem através do vscode" width="400"/>
+
 >abra uma nova janela do VsCode e selecione o ícone do git (marcado em vermelho), escolha a opção de `Clone Repository` (marcado em verde)
 
 2. escolha a opção `Clone From GitHub`
