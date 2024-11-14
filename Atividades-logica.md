@@ -19,7 +19,7 @@
 1. Faça um programa que leia o nome de um aluno e suas três notas, calcule a média e informe se ele está aprovado (média maior ou igual a 7) ou reprovado.
 
 ### Desafio
-14. Crie um programa que resolva a equação quadrática (ax² + bx + c = 0) e informe as raízes, se existirem.
+15. Crie um programa que resolva a equação quadrática (ax² + bx + c = 0) e informe as raízes, se existirem.
 1. Escreva um programa que leia uma data (dia, mês, ano) e verifique se é uma data válida.
 1. Crie um programa que simule um caixa eletrônico e dê o troco em notas (R$100, R$50, R$20, R$10, R$5, R$2, R$1).
 1. Escreva um programa que leia uma senha e permita até três tentativas para acertar. Caso contrário, bloqueie o acesso.
@@ -74,7 +74,7 @@ O Objetivo dessa lista é utilizar é praticar os conceitos de laços de repeti�
     - Verifique se uma matriz fornecida pelo usuário é um quadrado mágico utilizando laços de repetição.
     - (Um quadrado mágico é uma matriz onde a soma de cada linha, coluna e diagonal é a mesma).
 
-### Extras (diversas)
+## Extras (diversas)
 1. Escreva um programa que exiba "Hello, World!" no console.
 1. Crie uma função que receba dois números e retorne a soma deles.
 1. Escreva um programa que peça ao usuário para digitar seu nome e exiba uma mensagem de boas-vindas.
