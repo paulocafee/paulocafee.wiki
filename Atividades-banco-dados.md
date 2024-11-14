@@ -1,26 +1,20 @@
-# Atividade 1
-
+## consulta de formulários
 1. Crie um formulário com os gêneros dos filmes esse formulário deve possuir apenas opções com o **radio button** ao selecionar uma das opções e enviar com o PHP você deve exibir qual foi a opção marcada:
-- Se eu selecionar Ação e clicar em enviar: ***resultado esperado***  `Você escolheu o gênero Ação`
-***
+    - Se eu selecionar Ação e clicar em enviar ***resultado esperado***:  `Você escolheu o gênero Ação`
+1. Crie um formulário com os gêneros dos filmes esse formulário deve possuir apenas opções com o **checkbox** ao selecionar uma das opções ou mais que uma  e enviar com o _PHP_ você deve exibir qual foi as opções marcadas:
+    - Se eu selecionar Ação, aventura e ficção ao clicar em enviar ***resultado esperado***: `Você escolheu o gênero Ação, aventura e ficção`
+1. No formulário do **radio button**, agora deve trazer em formato de *TABELA* os resultados referente a escolha do usuário  
+1. No formulário do **checkbox**, agora deve trazer em formato de *TABELA* os resultados referente as escolhas do usuário
 
-2. Crie um formulário com os gêneros dos filmes esse formulário deve possuir apenas opções com o **checkbox** ao selecionar uma das opções (ou mais que uma  e enviar com o _PHP_ você deve exibir qual foi as opções marcadas:
-- Se eu selecionar Ação, aventura e ficção ao clicar em enviar: ***resultado esperado*** `Você escolheu o gênero Ação, aventura e ficção`
-***
+## Consulta de filmes
+1. **(desafio)** Crie um input que consulte a tabela de dados, nessa consulta pode ser procurado pelo nome do filme, nome do artista, ano de lançamento do filme ou ano de nascimento do artista 
 
-3. No formulário do **radio button**, agora deve trazer em formato de *TABELA* os resultados referente a escolha do usuário  
-***
-
-4. No formulário do **checkbox**, agora deve trazer em formato de *TABELA* os resultados referente as escolhas do usuário
-***
-
-5. **(desafio)** Crie um input que consulte a tabela de dados, nessa consulta pode ser procurado pelo nome do filme, nome do artista, ano de lançamento do filme ou ano de nascimento do artista 
-
-``` sql
+```sql
 -- Tabela com os dados do filme
 CREATE DATABASE IF NOT EXISTS bd_filmes;
 USE bd_filmes;
-
+```
+```sql
 -- Tabela tb_filme
 CREATE TABLE tb_filme (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -30,6 +24,25 @@ CREATE TABLE tb_filme (
     diretor VARCHAR(100) NOT NULL
 );
 
+-- Tabela tb_artista
+CREATE TABLE tb_artista (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    ano_nascimento INT NOT NULL
+);
+
+-- Tabela tb_filme_artista (relacionamento muitos para muitos)
+CREATE TABLE tb_filme_artista (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    id_filme INT,
+    id_artista INT,
+    FOREIGN KEY (id_filme) REFERENCES tb_filme(id),
+    FOREIGN KEY (id_artista) REFERENCES tb_artista(id)
+);
+
+```
+
+```sql
 -- Inserindo alguns filmes
 INSERT INTO tb_filme (nome, genero, ano_lancamento, diretor) VALUES
     ('Pulp Fiction', 'Drama', 1994, 'Quentin Tarantino'),
@@ -63,13 +76,6 @@ INSERT INTO tb_filme (nome, genero, ano_lancamento, diretor) VALUES
     ('City of God', 'Crime', 2002, 'Fernando Meirelles'),
     ('The Intouchables', 'Biography', 2011, 'Olivier Nakache');
 
--- Tabela tb_artista
-CREATE TABLE tb_artista (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    nome VARCHAR(100) NOT NULL,
-    ano_nascimento INT NOT NULL
-);
-
 -- Inserindo alguns artistas
 INSERT INTO tb_artista (nome, ano_nascimento) VALUES
     ('John Travolta', 1954),
@@ -101,15 +107,6 @@ INSERT INTO tb_artista (nome, ano_nascimento) VALUES
     ('Fernando Meirelles', 1955),
     ('Olivier Nakache', 1973);
 
--- Tabela tb_filme_artista (relacionamento muitos para muitos)
-CREATE TABLE tb_filme_artista (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    id_filme INT,
-    id_artista INT,
-    FOREIGN KEY (id_filme) REFERENCES tb_filme(id),
-    FOREIGN KEY (id_artista) REFERENCES tb_artista(id)
-);
-
 -- Inserindo relacionamentos entre filmes e artistas
 INSERT INTO tb_filme_artista (id_filme, id_artista) VALUES
     (1, 11), -- Quentin Tarantino em Pulp Fiction
@@ -134,6 +131,4 @@ INSERT INTO tb_filme_artista (id_filme, id_artista) VALUES
     (10, 21),-- Hugo Weaving em The Matrix
     (11, 11),-- Quentin Tarantino em The Godfather
     (11, 22);-- Marlon Brando em The Godfather
-
-
 ```

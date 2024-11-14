@@ -22,8 +22,8 @@ Tudo que precisamos saber para começar a trabalhar com o [JavaScript](JavaScrip
 
 ### Logica de Programação
 - Exercícios logica de programação
-  - [Condições](Atividade-condição)
-  - [Laços](Atividade-laço)
-  - [Atividade Extra](Atividade-desafio)
+  - [Condições](Atividades-logica#condições)
+  - [Laços](Atividades-logica.md#laço-de-repetição)
+  - [Atividade Extra](Atividades-logica.md#extras-diversas)
 - Exercícios back-end
-  - [Consulta Banco de Dados](Atividade-consulta-banco-dados)
+  - [Consulta Banco de Dados](Atividades-banco-dados.md)
