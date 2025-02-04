@@ -5,7 +5,7 @@
 
 1. Após a instalação, o GitHub Desktop vai solicitar que você faça login na sua conta GitHub. Escolha a opção `Sign in to GitHub.com`.
 
-![Conta GitHub](<img/github_desktop/Instalação github.png>)
+![Conta GitHub](img/github_desktop/github.png)
 
 2. Acesse a sua conta...
 
