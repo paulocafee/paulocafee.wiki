@@ -30,3 +30,8 @@ Tudo que precisamos saber para começar a trabalhar com o [JavaScript](JavaScrip
   - [Atividade Extra](Atividades-logica#extras-diversas)
 - Exercícios de back-end
   - [Consulta Banco de Dados](Atividades-banco-dados)
+
+## Tutoriais
+Se você está querendo testar IA generativa de forma prática, esse tutorial vai te ajudar! Aqui mostramos como instalar o Langflow (uma ferramenta visual para montar fluxos com IA) e o Ollama (pra rodar modelos de linguagem direto na sua máquina, sem depender de nuvem).
+
+- [Instalação do Langflow e Ollama](Langflow)
