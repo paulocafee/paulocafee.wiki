@@ -1,8 +1,37 @@
 # Tutorial de Instalação: Langflow + Ollama
 
-> Este guia está dividido em duas partes:
-> - **Parte 1**: Instalação do Langflow, um framework visual para fluxos de IA.
-> - **Parte 2**: Instalação do Ollama, uma ferramenta para executar modelos de linguagem localmente (como o Gemma 3).
+Antes de começarmos, é importante entender alguns conceitos essenciais que ajudarão a compreender as ferramentas que vamos instalar e utilizar neste tutorial.
+
+### O que é um Bot, um Bot Agente e uma IA?
+
+- **Bot**: Um bot é uma aplicação automatizada que pode realizar tarefas específicas com base em comandos ou interações. Ele pode ser simples, como um bot de chat que responde perguntas comuns, ou mais complexo, como um assistente virtual que interage em tempo real com usuários.
+  
+- **Bot Agente**: Um bot agente é uma versão mais avançada de um bot tradicional. Ele não apenas executa comandos automatizados, mas pode também tomar decisões, aprender com interações passadas e se adaptar a novas informações. Em outras palavras, ele tem mais autonomia e capacidade de interação do que um bot comum.
+  
+- **Inteligência Artificial (IA)**: A IA refere-se a sistemas computacionais projetados para realizar tarefas que, tradicionalmente, exigem inteligência humana, como reconhecimento de fala, tomada de decisões e aprendizado de padrões. A IA pode ser baseada em algoritmos simples ou complexos, dependendo da tarefa que precisa ser executada.
+
+### Como Funciona uma IA?
+
+Uma IA funciona através de algoritmos e modelos matemáticos que permitem à máquina "aprender" com dados. Esse aprendizado pode ocorrer de diversas formas:
+
+- **Aprendizado supervisionado**: A máquina aprende com dados rotulados, ou seja, ela é treinada com exemplos que já possuem a resposta correta.
+- **Aprendizado não supervisionado**: A máquina aprende sem respostas pré-definidas, identificando padrões e estruturas nos dados.
+- **Aprendizado por reforço**: A máquina aprende com base em recompensas e punições, ajustando seu comportamento conforme o sucesso ou falha nas tarefas.
+
+Essa capacidade de aprender e melhorar com o tempo é o que torna as IAs poderosas, permitindo que elas sejam aplicadas em uma vasta gama de áreas, desde chatbots simples até sistemas de reconhecimento de voz e visão computacional.
+
+### O que é um LLM?
+
+Um **LLM** (Large Language Model) é um tipo de modelo de IA projetado para processar e gerar linguagem natural de forma eficiente. Ele é treinado com grandes volumes de texto para entender padrões linguísticos, relações semânticas e gerar respostas contextualmente apropriadas. Exemplos de LLMs incluem modelos como GPT-3, GPT-4 e BERT.
+
+Esses modelos são capazes de realizar diversas tarefas, como:
+
+- Responder a perguntas.
+- Gerar textos coerentes.
+- Traduzir línguas.
+- Realizar resumos automáticos.
+  
+A chave para o sucesso dos LLMs está na sua capacidade de entender e gerar texto que pareça humano, tornando-os ideais para aplicações em chatbots, assistentes virtuais e outros sistemas de interação natural.
 
 ---
 
