@@ -43,9 +43,10 @@ O Langflow é uma ferramenta que permite criar aplicações com IA generativa de
 
 ```bash
 sudo apt update && sudo apt upgrade -y
+```
+```bash
 sudo apt install python3 python3-pip python3-venv git build-essential -y
 ```
-
 **Explicação:**
 - Atualiza o sistema.
 - Instala:
