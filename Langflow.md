@@ -127,3 +127,4 @@ ollama run gemma3
 
 **Explicação:**
 - Faz o download (se necessário) e executa o modelo `gemma3`, permitindo interações com IA localmente, sem precisar de conexão com a nuvem.
+- o endereço padrão de execução do ollama é `http://127.0.0.1:11434`
