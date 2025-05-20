@@ -20,6 +20,10 @@ Tudo que precisamos saber para começar a trabalhar com o [JavaScript](JavaScrip
 ## Desafios
 > Separei algumas atividades para que vocês se desafiem um pouco. Separei elas por categorias.
 
+### HTML
+- Exercícios para trabalhar marcações em HTML
+  - [HTML](HTML)
+
 ### PHP
 - [Laço de repetição](PHP)
 
