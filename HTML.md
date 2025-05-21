@@ -75,6 +75,15 @@
 - Um fundo de cor clara.
 - Um link com cor personalizada que muda ao passar o mouse (hover).
 
+## Atividade 10 – Menu de Atividades
+> Crie uma página com:
+
+- Crie o arquivo `index.html`
+- Coloque o link de cada atividade
+- Crie um `quadrado` com o titulo, descrição e link das atividades anteriores
+- Os `quadrados` devem estar lado a lado, cada linha deve ter 3 `quadrado`
+- Utilize o CSS para personalizar os `quadrados` (ex: hover, tamanho, espaçamento e cores)
+
 ---
 ## Desafio – Página de Personagem Favorito
 ***Objetivo:***
