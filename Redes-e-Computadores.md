@@ -1,9 +1,11 @@
 ## 📘 Atividade de Redes de Computadores
 
-1. Informe qual é a rede e o endereço de broadcast das seguintes sub-redes:
+1. Informe qual é a rede e o endereço de broadcast das seguintes sub-redes:  
+> Responda apenas a primeira rede de cada bloco, e informe a quantidade de IPs válidos.
    - `192.168.0.0/26`
    - `192.168.0.0/23`
    - `192.168.0.0/20`
+   - `192.168.0.0/19`
 
 2. O que é uma rede de computadores?
 
