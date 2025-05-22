@@ -24,44 +24,44 @@
   - IPs válidos: **8190**
 
 2. O que é uma rede de computadores?  
-   > É um conjunto de dispositivos conectados entre si que compartilham recursos, como arquivos, impressoras e acesso à internet.
+> É um conjunto de dispositivos conectados entre si que compartilham recursos, como arquivos, impressoras e acesso à internet.
 
 3. Verdadeiro ou falso:  
    "Para que uma rede exista, ela precisa estar conectada a uma rede Wi-Fi."  
-   > **Falso** — A rede pode ser com ou sem fio (Wi-Fi ou cabeada).
+> **Falso** — A rede pode ser com ou sem fio (Wi-Fi ou cabeada).
 
 4. Pensando em um conector com pinos numerados de 1 a 8, quais pinos são responsáveis pela transmissão de dados?  
-   > Pinos **1 e 2** transmitem dados; **3 e 6** recebem.
+> Pinos **1 e 2** transmitem dados; **3 e 6** recebem.
 
 5. Qual é o menor número possível representado em binário?  
-   > **0**
+> **0**
 
 6. Qual é o maior número possível representado em hexadecimal usando apenas dois dígitos?  
-   > **FF** (equivale a 255 em decimal)
+> **FF** (equivale a 255 em decimal)
 
 7. Qual a diferença entre um cabo rollover e um cabo crossover?  
-   > O **cabo rollover** é usado para conectar um computador à porta de console de um roteador/switch. O **cabo crossover** é usado para conectar dispositivos do mesmo tipo, como dois computadores ou dois switches.
+> O **cabo rollover** é usado para conectar um computador à porta de console de um roteador/switch. O **cabo crossover** é usado para conectar dispositivos do mesmo tipo, como dois computadores ou dois switches.
 
 8. Qual é a função de um firewall em uma rede de computadores?  
-   > Proteger a rede controlando o tráfego de entrada e saída, bloqueando acessos não autorizados.
+> Proteger a rede controlando o tráfego de entrada e saída, bloqueando acessos não autorizados.
 
 9. Qual é o nome do serviço responsável por distribuir endereços IP automaticamente para os dispositivos em uma rede?  
-   > **DHCP (Dynamic Host Configuration Protocol)**
+> **DHCP (Dynamic Host Configuration Protocol)**
 
 10. O que é uma WAN?  
-   > **Wide Area Network** — Rede de longa distância que conecta redes locais (LANs) geograficamente distantes, como a internet.
+> **Wide Area Network** — Rede de longa distância que conecta redes locais (LANs) geograficamente distantes, como a internet.
 
 11. O que é uma LAN?  
-   > **Local Area Network** — Rede local que conecta dispositivos próximos, como em uma casa, escola ou escritório.
+> **Local Area Network** — Rede local que conecta dispositivos próximos, como em uma casa, escola ou escritório.
 
 12. Qual a função do coração?  
-   > Bombear o sangue para todo o corpo, fornecendo oxigênio e nutrientes.
+> Sofrer
 
 13. O que significa o termo "IP"?  
-   > **Internet Protocol** — Protocolo de comunicação que identifica dispositivos em uma rede por meio de endereços únicos.
+> **Internet Protocol** — Protocolo de comunicação que identifica dispositivos em uma rede por meio de endereços únicos.
 
 14. Para que serve o protocolo DNS em uma rede?  
-   > Traduz nomes de domínios (como google.com) em endereços IP, facilitando a navegação.
+> Traduz nomes de domínios (como google.com) em endereços IP, facilitando a navegação.
 
 15. Qual é a diferença entre um endereço IP estático e um dinâmico?  
    > **Estático**: configurado manualmente e fixo.  
