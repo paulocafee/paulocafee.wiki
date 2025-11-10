@@ -1,5 +1,7 @@
 # 50 Respostas SQL (Apenas SELECT, WHERE, LIKE, JOIN, ORDER BY)
 
+## [Banco de Referencia](img/sql/db_escola-202511100135.sql)
+
 ## Parte 1: Questões Simples (SELECT, WHERE, LIKE, ORDER BY)
 
 1. Liste o nome completo e o id_aluno de todos os estudantes cadastrados, ordenando pelo nome do aluno.
