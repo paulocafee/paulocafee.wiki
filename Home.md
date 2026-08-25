@@ -1,41 +1,51 @@
-# Olá Mundo!!
+# Home
 
-> Esta wiki foi criada para o registro de aulas da turma de Técnico em Informática. Aqui você encontrará tutoriais e atividades que são convenientes para as aulas.
+> Bem-vindo à wiki de programação da turma. Este espaço reúne conteúdos, exercícios e materiais de apoio que são utilizados ao longo do curso, com foco em aprendizagem prática e gradual.
 
-## VS Code
-Vamos começar pelo começo. Para começar a trabalhar com programação, devemos utilizar um editor de código. Recomendo fortemente o uso do [Visual Studio Code](https://code.visualstudio.com/). Aqui eu separei algumas das melhores extensões para melhorar ainda mais sua experiência: [Extensões VsCode](Configuração-Vs-Code).
+## Introdução
 
-## Git
-Vamos aprender o necessário para clonar e subir alterações no nosso GitHub. Como bons programadores que somos, vamos fazer esse processo através da linha de comando. 😄 Como já dizia Mogli, vamos utilizar o necessário, somente o necessário do [GIT](Git).
+Esta wiki funciona como um guia de referência para alunos que estão iniciando ou aprofundando conhecimentos em programação. Aqui você encontra tutoriais sobre ferramentas, linguagens, atividades e boas práticas de desenvolvimento.
 
-## GitHub Desktop
-Ah, o GitHub Desktop! Aquele amigo que está sempre lá para facilitar a nossa vida de programador. Vamos aprender a instalá-lo e configurá-lo, porque quem não gosta de um pouco de praticidade, não é mesmo? Vamos aprender o necessário para clonar e subir alterações no nosso GitHub. Como bons programadores que somos [GitHub Desktop](GitHub-Desktop).
+## Navegação rápida
 
-## Acordo de Colaboração
-Bem, isso que vou sugerir não é uma regra rígida, mas é interessante seguirmos alguns padrões para facilitar a leitura do código. Isso funciona principalmente para manter um padrão e facilitar futuras manutenções. Por isso, criei um [acordo de colaboração](Acordo-de-colaboração) com pequenas regras para manter o mesmo padrão entre as turmas.
+### Ferramentas e ambiente
+- [Configurações do VS Code](Configurações-vscode)
+- [Git](Git)
+- [GitHub Desktop](GitHub-Desktop)
 
-## Navegação
-Tudo que precisamos saber para começar a trabalhar com o [JavaScript](JavaScript).
+### Linguagens e desenvolvimento web
+- [HTML](HTML)
+- [JavaScript](JavaScript)
+- [PHP](PHP)
+- [SQL](SQL)
 
-## Desafios
-> Separei algumas atividades para que vocês se desafiem um pouco. Separei elas por categorias.
+### Organização e boas práticas
+- [Acordo de colaboração](Acordo-de-colaboração)
 
-### HTML
-- Exercícios para trabalhar marcações em HTML
-  - [HTML](HTML)
+### Atividades e desafios
+- [Atividades de lógica](Atividades-logica)
+- [Atividades de banco de dados](Atividades-banco-dados)
+- [HTML](HTML)
+- [PHP](PHP)
 
-### PHP
-- [Laço de repetição](PHP)
+### Tutoriais extras
+- [Langflow + Ollama](Langflow)
 
-### Lógica de Programação
-- Exercícios de lógica de programação
-  - [Condições](Atividades-logica#condições)
-  - [Laços](Atividades-logica#laço-de-repetição)
-  - [Atividade Extra](Atividades-logica#extras-diversas)
-- Exercícios de back-end
-  - [Consulta Banco de Dados](Atividades-banco-dados)
+## Sequência recomendada para estudos
 
-## Tutoriais
-Se você está querendo testar IA generativa de forma prática, esse tutorial vai te ajudar! Aqui mostramos como instalar o Langflow (uma ferramenta visual para montar fluxos com IA) e o Ollama (pra rodar modelos de linguagem direto na sua máquina, sem depender de nuvem).
+Se você está começando, a ordem mais natural é:
 
-- [Instalação do Langflow e Ollama](Langflow)
+1. [Configurações do VS Code](Configurações-vscode)
+2. [Git](Git)
+3. [HTML](HTML)
+4. [JavaScript](JavaScript)
+5. [PHP](PHP)
+6. [SQL](SQL)
+
+## Dica final
+
+A melhor forma de aprender programação não é apenas ler conteúdos, e sim praticar constantemente. Experimente criar pequenos projetos, testar conceitos e buscar compreender cada etapa do processo. A consistência faz muito mais diferença do que a quantidade de conteúdo lido.
+
+---
+
+> Esta wiki foi pensada para servir como material de apoio ao estudo, consulta rápida e revisão de conteúdos durante as aulas.

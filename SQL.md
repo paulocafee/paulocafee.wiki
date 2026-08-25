@@ -1,3 +1,39 @@
+# SQL
+
+## Introdução
+
+SQL é a linguagem padrão para trabalhar com bancos de dados relacionais. Com ela, você pode consultar, filtrar, organizar e relacionar informações armazenadas em tabelas.
+
+## O que você aprende com SQL?
+
+Em projetos reais, os dados são armazenados em bancos. O SQL permite:
+
+- localizar informações específicas;
+- juntar dados de diferentes tabelas;
+- filtrar registros por regras e condições;
+- ordenar resultados;
+- agrupar dados para análise.
+
+## Conceitos básicos
+
+- `SELECT`: seleciona colunas;
+- `FROM`: define a tabela utilizada;
+- `WHERE`: filtra registros;
+- `LIKE`: busca por padrões;
+- `ORDER BY`: ordena os resultados;
+- `JOIN`: combina dados de duas ou mais tabelas.
+
+## Relação com outras áreas da programação
+
+- [HTML](HTML) organiza a interface;
+- [JavaScript](JavaScript) torna a página interativa;
+- [PHP](PHP) pode consumir dados do banco;
+- [Git](Git) controla o histórico do projeto.
+
+> A linguagem SQL é fundamental para quem quer trabalhar com sistemas, relatórios, cadastros e aplicações web que dependem de dados.
+
+---
+
 # 50 Respostas SQL (Apenas SELECT, WHERE, LIKE, JOIN, ORDER BY)
 
 ## [Banco de Referencia](img/sql/db_escola-202511100135.sql)

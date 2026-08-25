@@ -1,21 +1,50 @@
-## consulta de formulários
-1. Crie um formulário com os gêneros dos filmes esse formulário deve possuir apenas opções com o **radio button** ao selecionar uma das opções e enviar com o PHP você deve exibir qual foi a opção marcada:
-    - Se eu selecionar Ação e clicar em enviar ***resultado esperado***:  `Você escolheu o gênero Ação`
-1. Crie um formulário com os gêneros dos filmes esse formulário deve possuir apenas opções com o **checkbox** ao selecionar uma das opções ou mais que uma  e enviar com o _PHP_ você deve exibir qual foi as opções marcadas:
-    - Se eu selecionar Ação, aventura e ficção ao clicar em enviar ***resultado esperado***: `Você escolheu o gênero Ação, aventura e ficção`
-1. No formulário do **radio button**, agora deve trazer em formato de *TABELA* os resultados referente a escolha do usuário  
-1. No formulário do **checkbox**, agora deve trazer em formato de *TABELA* os resultados referente as escolhas do usuário
+# Banco de dados: consulta e manipulação de dados
 
-## Consulta de filmes
-1. **(desafio)** Crie um input que consulte a tabela de dados, nessa consulta pode ser procurado pelo nome do filme, nome do artista, ano de lançamento do filme ou ano de nascimento do artista 
+Nesta atividade, vamos trabalhar com formulários em PHP e consultas SQL para manipular informações de filmes e artistas. A ideia é praticar a relação entre banco de dados, lógica de programação e interface web.
+
+## 1. Formulários em PHP
+
+### Atividade 1: radio button
+Crie um formulário com opções de gênero de filmes usando `radio button`. Ao enviar, o PHP deve exibir a opção selecionada.
+
+Exemplo de resultado:
+
+```text
+Você escolheu o gênero Ação
+```
+
+### Atividade 2: checkbox
+Crie um formulário com opções de gênero usando `checkbox`, permitindo selecionar mais de uma opção. Ao enviar, o PHP deve mostrar todas as opções escolhidas.
+
+Exemplo de resultado:
+
+```text
+Você escolheu o gênero Ação, aventura e ficção
+```
+
+### Atividade 3: radio button em tabela
+Agora, ao enviar a seleção do `radio button`, exiba o resultado em formato de tabela.
+
+### Atividade 4: checkbox em tabela
+Agora, ao enviar as opções do `checkbox`, exiba o resultado em formato de tabela.
+
+## 2. Consulta de filmes
+
+Crie um sistema que permita consultar dados em uma base de filmes. A busca pode ser feita por:
+
+- nome do filme;
+- nome do artista;
+- ano de lançamento;
+- ano de nascimento do artista.
+
+### Estrutura do banco de dados
 
 ```sql
--- Tabela com os dados do filme
 CREATE DATABASE IF NOT EXISTS bd_filmes;
 USE bd_filmes;
 ```
+
 ```sql
--- Tabela tb_filme
 CREATE TABLE tb_filme (
     id INT AUTO_INCREMENT PRIMARY KEY,
     nome VARCHAR(100) NOT NULL,
@@ -24,14 +53,12 @@ CREATE TABLE tb_filme (
     diretor VARCHAR(100) NOT NULL
 );
 
--- Tabela tb_artista
 CREATE TABLE tb_artista (
     id INT AUTO_INCREMENT PRIMARY KEY,
     nome VARCHAR(100) NOT NULL,
     ano_nascimento INT NOT NULL
 );
 
--- Tabela tb_filme_artista (relacionamento muitos para muitos)
 CREATE TABLE tb_filme_artista (
     id INT AUTO_INCREMENT PRIMARY KEY,
     id_filme INT,
@@ -39,11 +66,11 @@ CREATE TABLE tb_filme_artista (
     FOREIGN KEY (id_filme) REFERENCES tb_filme(id),
     FOREIGN KEY (id_artista) REFERENCES tb_artista(id)
 );
-
 ```
 
+### Inserindo dados
+
 ```sql
--- Inserindo alguns filmes
 INSERT INTO tb_filme (nome, genero, ano_lancamento, diretor) VALUES
     ('Pulp Fiction', 'Drama', 1994, 'Quentin Tarantino'),
     ('Inception', 'Sci-Fi', 2010, 'Christopher Nolan'),
@@ -75,8 +102,9 @@ INSERT INTO tb_filme (nome, genero, ano_lancamento, diretor) VALUES
     ('Saving Private Ryan', 'Drama', 1998, 'Steven Spielberg'),
     ('City of God', 'Crime', 2002, 'Fernando Meirelles'),
     ('The Intouchables', 'Biography', 2011, 'Olivier Nakache');
+```
 
--- Inserindo alguns artistas
+```sql
 INSERT INTO tb_artista (nome, ano_nascimento) VALUES
     ('John Travolta', 1954),
     ('Uma Thurman', 1970),
@@ -106,29 +134,48 @@ INSERT INTO tb_artista (nome, ano_nascimento) VALUES
     ('Bryan Singer', 1965),
     ('Fernando Meirelles', 1955),
     ('Olivier Nakache', 1973);
+```
 
--- Inserindo relacionamentos entre filmes e artistas
+```sql
 INSERT INTO tb_filme_artista (id_filme, id_artista) VALUES
-    (1, 11), -- Quentin Tarantino em Pulp Fiction
-    (1, 12), -- Christopher Nolan em Pulp Fiction
-    (2, 13), -- James Cameron em Inception
-    (2, 3),  -- Leonardo DiCaprio em Inception
-    (3, 14), -- The Wachowskis em The Matrix
-    (3, 5),  -- Keanu Reeves em The Matrix
-    (4, 15), -- Robert Zemeckis em Forrest Gump
-    (4, 7),  -- Anne Hathaway em Forrest Gump
-    (5, 16), -- Frank Darabont em The Shawshank Redemption
-    (5, 9),  -- Morgan Freeman em The Shawshank Redemption
-    (6, 12), -- Christopher Nolan em Interstellar
-    (6, 17), -- Matthew McConaughey em Interstellar
-    (7, 13), -- James Cameron em Titanic
-    (7, 18), -- Kate Winslet em Titanic
-    (8, 12), -- Christopher Nolan em The Dark Knight
-    (8, 19), -- Christian Bale em The Dark Knight
-    (9, 13), -- James Cameron em Avatar
-    (9, 20), -- Sam Worthington em Avatar
-    (10, 14),-- The Wachowskis em The Matrix
-    (10, 21),-- Hugo Weaving em The Matrix
-    (11, 11),-- Quentin Tarantino em The Godfather
-    (11, 22);-- Marlon Brando em The Godfather
+    (1, 11),
+    (1, 12),
+    (2, 13),
+    (2, 3),
+    (3, 14),
+    (3, 5),
+    (4, 15),
+    (4, 7),
+    (5, 16),
+    (5, 9),
+    (6, 12),
+    (6, 17),
+    (7, 13),
+    (7, 18),
+    (8, 12),
+    (8, 19),
+    (9, 13),
+    (9, 20),
+    (10, 14),
+    (10, 21),
+    (11, 11),
+    (11, 22);
+```
+
+## 3. Desafio final
+
+Crie um campo de busca que permita consultar o banco por:
+
+- nome do filme;
+- nome do artista;
+- ano de lançamento;
+- ano de nascimento do artista.
+
+Esse desafio ajuda a entender melhor como funciona a pesquisa em sistemas reais e como os dados ficam organizados em tabelas relacionadas.
+
+> O principal objetivo aqui é entender a lógica de relacionamento entre tabelas e a prática de consultas em bancos de dados.
+
+- [SQL](SQL)
+- [PHP](PHP)
+- [HTML](HTML)
 ```

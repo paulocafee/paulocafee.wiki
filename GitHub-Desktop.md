@@ -1,84 +1,116 @@
+# GitHub Desktop
+
+## Introdução
+
+O GitHub Desktop é uma ferramenta que facilita o uso do Git sem precisar digitar todos os comandos no terminal. Ele é muito útil para quem está começando, porque mostra de forma visual o que está acontecendo no repositório.
+
+## Para que serve o GitHub Desktop?
+
+Com ele você consegue:
+
+- clonar repositórios do GitHub;
+- acompanhar arquivos alterados;
+- criar commits;
+- enviar alterações para o remoto;
+- abrir o projeto diretamente no VS Code;
+- manter o fluxo de trabalho mais simples.
+
 ## Instalando o GitHub Desktop
-1. Baixe e instale o [GitHub Desktop](https://desktop.github.com/download/)
+1. Acesse o site oficial: [GitHub Desktop](https://desktop.github.com/download/)
+2. Baixe a versão correta para o seu sistema operacional.
+3. Instale o programa e siga as instruções padrão.
 
-## Configurando o GitHub Desktop
+## Configurando a conta
 
-1. Após a instalação, o GitHub Desktop vai solicitar que você faça login na sua conta GitHub. Escolha a opção `Sign in to GitHub.com`.
+1. Após a instalação, o GitHub Desktop vai pedir para você fazer login.
+2. Selecione a opção `Sign in to GitHub.com`.
 
 ![Conta GitHub](img/github_desktop/github.png)
 
-2. Acesse a sua conta...
+3. Informe seu usuário e senha ou use a autenticação do GitHub.
 
-<table>
-<tr>
-<td width="400px"> 
-
-![login](img/github_desktop/login_github.png) 
-
-</td>
-<td max-width="400px"> 
+![login](img/github_desktop/login_github.png)
 
 > [!NOTE]
-> O GitHub vai solicitar que você entre e autorize o acesso da plataforma.
+> O GitHub pode pedir autorização para liberar o acesso do aplicativo ao seu perfil.
 
-</td>
-</tr>
-<tr>
-<td>
-
-> [!WARNING]
-> Cuidado, às vezes o site vai ter concluído, mas o popup para abrir o GitHub Desktop pode não aparecer. Caso isso ocorra, é só fechar a página atual e abrir o aplicativo.
-
-</td>
-<td>
+4. Caso o popup não abra automaticamente, feche a janela e abra novamente o aplicativo.
 
 ![redirencionamento](./img/github_desktop/login_github03.png)
 
-</td>
-</tr>
-</table>
+5. Após concluir o login, escolha o e-mail associado à sua conta e clique em `Finish`.
 
 ![Login feito com sucesso](img/github_desktop/login_github04.png)
-> Após concluir as etapas, escolha o seu email e clique em **`Finish`**.
 
-## Clone GitHub Desktop
-1. Escolha o repositório que você deseja clonar...
+## Clonando um repositório
+
+1. Abra o GitHub Desktop.
+2. Clique em `Clone a repository from the Internet` ou escolha o repositório disponível na sua conta.
 
 ![alt text](img/github_desktop/clone02.png)
-> [!NOTE] 
-> Note que o aplicativo vai listar todos os SEUS repositórios. Escolha aquele que você vai utilizar.
 
-2. Download do Repositório
+> [!NOTE]
+> O aplicativo lista os repositórios associados à sua conta. Escolha aquele que você deseja trabalhar.
+
+3. Na tela de clonagem, escolha a pasta em que o projeto será salvo.
 
 ![alt text](img/github_desktop/clone03.png)
-> No campo `Local path`, escolha em que pasta do seu computador você vai clonar o projeto.
 
-3. Pronto, seu projeto foi clonado e essa é a tela `padrão` do GitHub Desktop. Note que nessa mesma tela temos um atalho para abrir o projeto no Visual Studio Code.
+4. Depois de concluir, o projeto será baixado para o seu computador.
+
 ![alt text](img/github_desktop/clone05.png)
 
-## Update Projeto
+5. A partir daí, você pode abrir o projeto diretamente no VS Code.
 
-1. Após fazer qualquer alteração no seu código, ele vai ser listado aqui!
+## Enviando alterações
+
+Quando você altera algum arquivo do projeto, o GitHub Desktop mostra uma lista dessas mudanças.
 
 ![alt text](img/github_desktop/envio01.png)
 
-2. Você deve **OBRIGATORIAMENTE** criar o seu comentário de commit e clicar em ***`Commit to main`***.
-<table>
-<tr>
-<td width="400px"> 
+### Criando um commit
+1. Escreva uma mensagem clara para o commit.
+2. Clique em `Commit to main`.
 
 ![alt text](img/github_desktop/envio02.png)
 
-</td>
-<td max-width="400px"> 
-
 > [!IMPORTANT]
-> Tente criar commits descritivos e não genéricos como `aula`, `alterações`, `update` e outros genéricos. Descreva bem as mudanças criadas.
+> Use mensagens descritivas. Evite textos genéricos como `aula`, `alterações`, `update` ou `finalizado` sem contexto.
 
-</td>
-</tr>
-</table>
+Exemplos bons:
 
-3. Sempre que você fizer um commit, será necessário subir as alterações. Note no canto direito superior que existe uma contagem de quantos commits foram feitos, mas ainda não foram atualizados. Para atualizar o seu projeto local com o projeto do repositório, clique em ***`Push origin`***.
+```text
+Adiciona estrutura inicial da página de login
+Corrige menu responsivo da home
+Atualiza instruções do tutorial de Git
+```
+
+### Enviando para o GitHub
+Depois de criar o commit, o aplicativo indica se há alterações pendentes para envio.
+
+1. Clique em `Push origin`.
+2. O projeto será atualizado no repositório remoto.
 
 ![alt text](img/github_desktop/envio03.png)
+
+## Fluxo recomendado
+Um fluxo simples e eficiente é:
+
+1. abrir o projeto;
+2. alterar arquivos;
+3. revisar as mudanças;
+4. fazer commit com mensagem clara;
+5. enviar para o GitHub.
+
+## Vantagens do GitHub Desktop
+- ajuda na visualização de alterações;
+- reduz a necessidade de memorizar comandos;
+- é prático para iniciantes;
+- funciona bem em conjunto com o VS Code.
+
+## Dica final
+O GitHub Desktop é ótimo para aprender o conceito de versionamento de forma visual. Com o tempo, você pode começar a usar o terminal também, porque ele oferece mais controle e é essencial em projetos maiores.
+
+- [Git](Git)
+- [Configurações do VS Code](Configurações-vscode)
+- [Visual Studio Code](https://code.visualstudio.com/)

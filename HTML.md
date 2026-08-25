@@ -1,4 +1,46 @@
-> Fazer só aula assistida é igual assistir vídeo de academia comendo pipoca: o cérebro até sabe o que fazer, mas o corpo continua no sofá.
+# HTML
+
+## Introdução
+
+HTML é a linguagem usada para estruturar páginas web. Com ele, definimos títulos, parágrafos, imagens, links, listas e outros elementos que formam o conteúdo da página.
+
+## Para que serve o HTML?
+
+Quando você acessa um site, o navegador lê o HTML e monta a página visualmente. Ou seja, o HTML organiza o conteúdo e o CSS cuida do visual, enquanto o JavaScript cuida do comportamento.
+
+## Estrutura básica de uma página
+
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Minha Página</title>
+  </head>
+  <body>
+    <h1>Olá, mundo!</h1>
+    <p>Este é meu primeiro conteúdo em HTML.</p>
+  </body>
+</html>
+```
+
+### Elementos principais
+
+- `h1` a `h6`: títulos e subtítulos;
+- `p`: parágrafo;
+- `a`: links;
+- `img`: imagens;
+- `ul` e `ol`: listas;
+- `section`: blocos de conteúdo.
+
+## Relacionados
+
+- [JavaScript](JavaScript)
+- [CSS](Configurações-vscode) 
+
+> A prática com HTML começa com pequenas páginas. Não precisa ser algo complexo para aprender a lógica da estrutura. O importante é entender como os elementos se organizam na página.
+
+---
 
 ## Atividade 1 – Títulos e Parágrafos
 > Crie uma página HTML com o seguinte conteúdo:

@@ -1,92 +1,103 @@
-> Durante nossas aulas iremos desenvolver muitos códigos, e por isso precisamos criar alguns acordos por isso desenvolvi esse padrão para podemos nos ajudar internamente
+# Acordo de colaboração
 
+## Introdução
 
-## Nomes Variáveis 
-Os nomes de variáveis podem ser criados de várias formas. Esses nomes podem ser usados para se referir a diferentes elementos no código. Aqui vamos listar os tipos de padrões e onde usar cada um deles.
+> Este documento reúne alguns padrões simples que ajudam a manter o código organizado, legível e mais fácil de manter em grupo. A ideia não é complicar o trabalho, e sim criar uma base comum para todos.
 
-Na programação nos temos alguns padrões de nomes eles são: `snake case, camel case, pascal case e kebab case`
+## 1. Nomeação de variáveis
 
-- **snake_case**
-    - snake case é o padrão que utiliza underline para separar as palavras então se eu tiver uma variável composta ela ficará: `nome_completo`.
-- **camelCase**
-    - camel case utiliza letras Maiúsculas para separar as palavras então ficaria: `nomeCompleto`, note que a primeira letra é minuscula.
-- **PascalCase**
-    - Pascal Case é semelhante ao camel case, mas diferente do seu antecessor ele começa com letra maiúscula `NomeCompleto`
-- **kebab-case**
-    - kebab case, ele utiliza o travessão '-' para separar as palavras: `nome-completo`, diferente dos nossos padrões anteriores esse é utilizado para nome de arquivos, principalmente arquivos de imagens e audios. 
+Na programação, os nomes usados para variáveis, funções e arquivos precisam ser claros e consistentes. Existem alguns padrões comuns:
 
-*Onde utilizamos cada um?*
-- snake_case e camelCase utilizamos para criar variáveis, o uso fica mais a gosto particular de qual usar
-- PascalCase utilizamos em funções e classes
-- kebab-case vamos utilizar para nomear os arquivos de `assets`
+- **snake_case**: usa underline para separar palavras.
+  - Exemplo: `nome_completo`
+- **camelCase**: a primeira palavra fica em minúsculo e as seguintes começam com maiúscula.
+  - Exemplo: `nomeCompleto`
+- **PascalCase**: semelhante ao camelCase, mas começa com maiúscula.
+  - Exemplo: `NomeCompleto`
+- **kebab-case**: usa hífen para separar palavras.
+  - Exemplo: `nome-completo`
 
-***exemplos***:
+### Quando usar cada um?
+
+- **snake_case** e **camelCase**: normalmente para variáveis.
+- **PascalCase**: usado em classes e funções.
+- **kebab-case**: usado principalmente em nomes de arquivos e recursos como imagens.
+
+### Exemplos
+
 ```php
-//PHP
-$snake_case   // variáveis
-$camelCase    // variáveis
-PascalCase()  // funções, classes
-
-/** Outras regrinhas que podemos seguir
-* palavra singular: variáveis, classes  
-* palavra plural: arrays, json, object */
+// PHP
+$snake_case
+$camelCase
+PascalCase()
 ```
 
 ```javascript
 // JavaScript
-var snake_case   // variáveis
-var camelCase    // variáveis
-PascalCase()     // funções, classes
-
-/** Outras regrinhas que podemos seguir
-* palavra singular: variáveis, classes  
-* palavra plural: arrays, json, object */
-
+var snake_case
+var camelCase
+PascalCase()
 ```
 
-*observação:* em `html` utilizamos a terminologia classe para a identificação de um grupo de elemento, a  gente acaba por adota o padrão de variáveis   
+> Em HTML, o termo mais comum é “classe”, então a ideia é seguir o padrão visual e organizacional da linguagem, sem perder a consistência.
 
-## Indentação
+## 2. Indentação
 
-para criar uma boa leitura de cada bloco de código utilizamos a identação, ela é feita utilizando 2 espaços ou a tecla TAB que também equivale a 4 espaços, vamos colocar esse espaçamento sempre que tivemos um comando dentro do outro exemplos
+Indentação é a organização visual do código. Ela mostra claramente onde cada bloco começa e termina. Isso facilita muito a leitura e ajuda a evitar erros.
+
+### Regra geral
+
+Quando um bloco de código estiver dentro de outro, ele deve ser recuado.
 
 ```php
-
-if(condição){
-    //aqui eu escrevo meu código
-    //notem que eu não começo no mesmo nível que o IF
-}
-
-while(condição){
-    //aqui eu escrevo meu código
-    //notem que eu não começo no mesmo nível que o WHILE
+if (condicao) {
+    // código dentro do if
+    if (outraCondicao) {
+        // código dentro do if interno
+    }
 }
 ```
 
-Na maioria das linguagens, usamos chaves `{}`. Sempre que houver código dentro delas, vamos indentar o conteúdo para demonstrar que estamos dentro daquele bloco de código. Com isso, criamos níveis de indentação, um dentro do outro.
+Esse recuo pode ser feito com espaços ou com a tecla `TAB`. O importante é manter a sequência e a organização do código.
+
+## 3. Nomes claros
+
+Evite nomes muito curtos ou pouco explicativos, como `x`, `a`, `dado`. Prefira nomes que deixem claro a função do elemento.
+
+Exemplos:
 
 ```php
-if(condição){
-    // Identação 'nível 1'
-    // 1 TAB
-    if (condição){
-        // Identação 'nível 2'
-        // note que agora eu estou 2 TABs a frente
-        if (condição){
-            // Identação 'nível 3'
-            // note que agora eu estou 3 TABs a frente
-        }
-    }
-}
-while(condição){
-    //1 TAB
-    while (condição){
-        //2 TABs
-        while(condição){
-            //3 TABs
-        }
-    }
-}
-
+$nome = "João";
+$idade = 18;
+$valor_total = 150.00;
 ```
-Conforme formos codando, vamos indentando o código. Dessa forma, conseguimos identificar com mais clareza onde cada coisa se encontra
+
+## 4. Comentários
+
+Comentários ajudam a documentar partes importantes do código. Use-os para explicar trechos mais complexos, mas sem exagerar.
+
+```php
+// Calcula a média das notas do aluno
+$media = ($n1 + $n2 + $n3) / 3;
+```
+
+## 5. Organização do projeto
+
+- mantenha arquivos e pastas com nomes coerentes;
+- organize o código por partes e funções;
+- evite misturar responsabilidades em um único bloco;
+- sempre que possível, separe lógica, visual e dados.
+
+## 6. Boas práticas para o grupo
+
+- escreva código de forma legível;
+- mantenha a consistência de nomes;
+- use indentação corretamente;
+- deixe o código fácil de entender para outra pessoa;
+- prefira clareza em vez de “gambiarra”.
+
+> O objetivo desta wiki e deste acordo é facilitar a colaboração entre alunos, professores e projetos. Código bom não é apenas aquele que funciona, mas também aquele que consegue ser lido com facilidade por outras pessoas.
+
+---
+
+[Voltar para a Home](Home)

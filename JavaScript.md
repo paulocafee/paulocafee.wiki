@@ -1,100 +1,227 @@
-> O tal do JavaScript
+# JavaScript
 
-Em 1995, Brendan Eich, um funcionário da Netscape, criou o JavaScript. Originalmente concebida como uma linguagem de script para websites, ela complementava o uso de Java em aplicações web mais complexas. No entanto, sua integração com páginas web e suporte nativo nos navegadores a tornaram mais popular que o Java no **frontend web**.
+## Introdução
 
-# Essenciais
+JavaScript é uma linguagem de programação muito usada no desenvolvimento web. Ela permite criar interatividade em páginas, validar formulários, alterar conteúdos da página e até construir aplicações mais complexas.
 
-No JavaScript para criar um comentário de apenas uma linha utilizamos 2 barras `\\` e para comentar em múltiplas linhas utilizamos barra asterisco para iniciar e asterisco barra para finalizar `\* *\`
+## O que ele faz?
 
-``` javascript
-    //Aqui eu tenho um comentário de uma linha
-    /*
-        Agora eu posso comentar
-        em mais de uma linha
-    */
-```
+JavaScript pode ser usado para:
 
-## Tipos de variáveis
+- alterar texto e elementos HTML;
+- responder a eventos do usuário, como clique e teclado;
+- validar campos de formulário;
+- criar animações e efeitos visuais;
+- trabalhar com dados e lógica de programação;
+- conectar a APIs e integrar sistemas.
 
-No javaScript não precisamos declarar o tipo de variável que vamos utilizar, mas é sempre bom entender quais são os tipos de variáveis primitivas no javascript
+Em resumo, HTML define a estrutura, CSS define o visual e JavaScript define o comportamento.
 
-``` javascript
-    "string"    // utilizando as aspas eu posso declarar o tipo string, o tipo string é utilizado normalmente para guardar e/ou representar um texto
-    1           // podemos utilizar números decimais (números 'inteiros') esses são os tipos int
-    1.5         // ao utilizar ponto (.) eu declaro o tipo float em algumas linguagens também é conhecida como double ambas tem a mesma funcionalidade primaria, ela é utilizada para guardar números fracionados
-    true        // a palavra true é uma das palavras reservadas do sistema ele significa 'verdade' o tipo do dado dele é o booleano ele nos retorna apenas um resultado de verdadeiro(true) ou falso(false)
-```
+## Comentários
 
-# Operadores
-
-## Operador de atribuição
->Os operadores de atribuição é utilizado para atribuir valores a variáveis.
+Comentários são úteis para explicar trechos do código ou deixar anotações para o futuro.
 
 ```javascript
-    nome_variavel = "uma variável bem legal..."
-    outraVariavel = 25
-    numero1 = 36.80
-    ativo = true
+// Comentário de uma linha
+
+/*
+Comentário em
+várias linhas
+*/
+```
+
+## Variáveis
+
+Em JavaScript, usamos variáveis para guardar valores. Podemos armazenar textos, números, valores lógicos e outros tipos de dados.
+
+```javascript
+let nome = "João";
+let idade = 18;
+let aprovado = true;
+let altura = 1.75;
+```
+
+### Tipos básicos
+
+```javascript
+"texto" // string
+25 // number
+1.75 // number decimal
+true // boolean
+false // boolean
+null // valor vazio
+undefined // valor não definido
+```
+
+## Operadores de atribuição
+
+O operador `=` serve para atribuir valor a uma variável.
+
+```javascript
+let nome = "Maria";
+let numero = 10;
+let ativo = true;
 ```
 
 ## Operadores aritméticos
->Os operadores aritméticos usam valores numéricos (literais ou variáveis) como seus operandos e retornam um único valor numérico.
+
+Esses operadores fazem cálculos matemáticos.
 
 ```javascript
-    2 + 3 = 5   // soma
-    2 - 3 = 1   // subtração
-    2 * 3 = 6   // multiplicação
-    3 / 2 = 1.5 // divisão
-    3 % 2 = 1   //  resto da divisão (conhecido também como modulo)
+let soma = 2 + 3;       // 5
+let subtracao = 5 - 2; // 3
+let multiplicacao = 4 * 2; // 8
+let divisao = 10 / 2;   // 5
+let resto = 10 % 3;    // 1
 ```
 
 ## Operadores relacionais
->Um operador de comparação compara seus operandos e retorna um valor com base na veracidade da comparação.`Boolean`
+
+Comparações retornam `true` ou `false`.
 
 ```javascript
-    <  // Operador "menor que".
-    >  // Operador "maior que".
-    <= // Operador "menor ou igual que".
-    >= // Operador "maior ou igual que".
-    == // Operador de igualdade
-    != // Operador de desigualdade
+console.log(5 > 3);     // true
+console.log(3 < 1);     // false
+console.log(10 >= 10);  // true
+console.log(7 <= 5);    // false
+console.log(4 == 4);    // true
+console.log(4 != 5);    // true
 ```
 
-Os operadores relacionais sempre vai nos retornar um resultado `Boolean` ou seja um resultado de verdadeiro ou falso.
+> O operador `==` compara valores. O `===` compara também o tipo do valor.
+
+## Operadores lógicos
+
+Usados para combinar condições.
 
 ```javascript
-    1 < 10   // true
-    1 > 10   // false
-    10 <= 10 // true
-    10 >= 10 // true
-    10 == 10 // true
-    10 != 10 // false
+let idade = 20;
+let maiorDeIdade = idade >= 18;
+let aluno = true;
+
+console.log(maiorDeIdade && aluno); // true
+console.log(maiorDeIdade || aluno); // true
 ```
 
-## Operadores Lógicos Binários
-> Operadores lógicos são normalmente usados com boolean (logical) valores, e quando eles são, eles retornam um valor Boolean.
+### `&&` (AND)
+Retorna verdadeiro somente se todas as condições forem verdadeiras.
 
+### `||` (OR)
+Retorna verdadeiro se pelo menos uma condição for verdadeira.
+
+## Estruturas condicionais
+
+Condicionais permitem tomar decisões no código.
+
+### `if`
 
 ```javascript
-    &&  // AND. (E)
-    ||  // OR. (OU)
+let idade = 18;
+
+if (idade >= 18) {
+  console.log("Você é maior de idade.");
+}
 ```
 
-Os operadores lógicos é utilizados para termos 2 ou mais condições de validação, o operador `&&`(AND) é utilizado para validar que todas as condições sejam verdadeiras ou seja condição 1 E condição 2 devem ter o resultado `true` para então retornar um verdadeiro. O operador logico `||`(OR) é utilizado para validar que ao menos uma das condições seja verdadeira eu posso ter 3 condições onde duas é falsa e uma é verdadeira se eu estiver utilizando o operador `||` o resultado final seria `true`
+### `if / else`
 
 ```javascript
-    10 == 10 && 11 != 11 // false
-    //Nesse caso deu falso porque uma das afirmações é falsa
-    10 == 10 || 11 != 11 // true
-    //Nesse caso deu verdadeiro porque uma das afirmações é verdadeira
+let nota = 7;
+
+if (nota >= 6) {
+  console.log("Aprovado");
+} else {
+  console.log("Reprovado");
+}
 ```
 
-# Leitura Adicional
-O [Mozilla Developer Network](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript) dispõe de uma excelente documentação sobre Javascript e seu uso nos browsers. E mais, é uma wiki, portanto conforme você vai aprendendo, mais você pode ir ajudando os outros compartilhando do seu conhecimento.
+### `else if`
 
-[Uma re-introdução do JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Language_overview) pela MDN cobre muito dos conceitos abordados aqui em mais detalhes. Este guia fala somente sobre a linguagem JavaScript em si; se você quiser aprender mais sobre e como usar o JavaScript em páginas na web, comece aprendendo sobre Document Object Model
+```javascript
+let nota = 8;
 
-[Aprenda Javascript por Exemplos e com Desafios](https://www.learneroo.com/modules/64/nodes/350) é uma variação desse guia com desafios.
+if (nota >= 9) {
+  console.log("Excelente");
+} else if (nota >= 6) {
+  console.log("Bom");
+} else {
+  console.log("Precisa estudar mais");
+}
+```
 
+## Laços de repetição
 
-[JavaScript: The Definitive Guide](https://www.amazon.com/gp/product/0596805527/) é o guia clássico / livro de referência.
+Laços são usados quando queremos repetir uma ação várias vezes.
+
+### `for`
+
+```javascript
+for (let i = 0; i < 5; i++) {
+  console.log(i);
+}
+```
+
+Esse laço imprime os valores 0, 1, 2, 3 e 4.
+
+### `while`
+
+```javascript
+let contador = 0;
+
+while (contador < 3) {
+  console.log(contador);
+  contador++;
+}
+```
+
+## Funções
+
+Funções ajudam a organizar o código e reaproveitar trechos de lógica.
+
+```javascript
+function saudacao(nome) {
+  return "Olá, " + nome + "!";
+}
+
+console.log(saudacao("Ana"));
+```
+
+Uma função pode receber parâmetros e retornar um valor.
+
+## Console
+
+O `console.log()` é muito usado para mostrar informações no console do navegador ou no terminal.
+
+```javascript
+console.log("Mensagem de teste");
+console.log(10 + 5);
+```
+
+## Exemplo completo
+
+```javascript
+let nome = "Carlos";
+let idade = 20;
+
+if (idade >= 18) {
+  console.log("Olá, " + nome + ". Você é maior de idade.");
+} else {
+  console.log("Olá, " + nome + ". Você ainda é menor de idade.");
+}
+```
+
+## Boas práticas
+
+- use nomes de variáveis claros;
+- evite códigos confusos e repetitivos;
+- sempre indente o código corretamente;
+- teste o programa em pequenas partes;
+- comente trechos importantes quando necessário.
+
+## Leitura complementar
+
+- [MDN - JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+- [Uma reintrodução ao JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
+- [W3Schools - JavaScript](https://www.w3schools.com/js/)
+
+> A melhor forma de aprender JavaScript é escrever código, testar e corrigir erros. Erro faz parte do processo e é uma etapa importante da aprendizagem.
