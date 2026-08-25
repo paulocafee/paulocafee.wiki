@@ -218,6 +218,13 @@ if (idade >= 18) {
 - teste o programa em pequenas partes;
 - comente trechos importantes quando necessário.
 
+## Relacionados
+
+- [Home](Home)
+- [HTML](HTML)
+- [PHP](PHP)
+- [SQL](SQL)
+
 ## Leitura complementar
 
 - [MDN - JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)

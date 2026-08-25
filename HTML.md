@@ -35,8 +35,10 @@ Quando você acessa um site, o navegador lê o HTML e monta a página visualment
 
 ## Relacionados
 
+- [Home](Home)
 - [JavaScript](JavaScript)
-- [CSS](Configurações-vscode) 
+- [PHP](PHP)
+- [SQL](SQL)
 
 > A prática com HTML começa com pequenas páginas. Não precisa ser algo complexo para aprender a lógica da estrutura. O importante é entender como os elementos se organizam na página.
 

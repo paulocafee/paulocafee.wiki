@@ -137,6 +137,7 @@ Esse comando envia os commits locais para o repositório remoto no GitHub.
 - Sempre mantenha o repositório organizado.
 
 ## Relacionados
+- [Home](Home)
 - [GitHub Desktop](GitHub-Desktop)
 - [Configurações do VS Code](Configurações-vscode)
 

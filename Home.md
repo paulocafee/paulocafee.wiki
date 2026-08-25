@@ -1,6 +1,6 @@
 # Home
 
-> Bem-vindo à wiki de programação da turma. Este espaço reúne conteúdos, exercícios e materiais de apoio que são utilizados ao longo do curso, com foco em aprendizagem prática e gradual.
+> Bem-vindo à wiki de programação da turma. Este espaço reúne conteúdos, exercícios e materiais de apoio utilizados ao longo do curso, com foco em aprendizagem prática e gradual.
 
 ## Introdução
 
@@ -25,11 +25,14 @@ Esta wiki funciona como um guia de referência para alunos que estão iniciando 
 ### Atividades e desafios
 - [Atividades de lógica](Atividades-logica)
 - [Atividades de banco de dados](Atividades-banco-dados)
-- [HTML](HTML)
-- [PHP](PHP)
 
-### Tutoriais extras
+### Rede e IA
+- [Rede e Computadores](Redes-e-Computadores.md)
 - [Langflow + Ollama](Langflow)
+
+### React Native
+- [Build local do APK React Native](Build-Local-ReactNativeMobile)
+- [Prebuild do React Native](Prebuild-ReactNativeMobile)
 
 ## Sequência recomendada para estudos
 

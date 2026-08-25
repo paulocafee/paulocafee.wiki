@@ -111,6 +111,7 @@ Um fluxo simples e eficiente é:
 ## Dica final
 O GitHub Desktop é ótimo para aprender o conceito de versionamento de forma visual. Com o tempo, você pode começar a usar o terminal também, porque ele oferece mais controle e é essencial em projetos maiores.
 
+- [Home](Home)
 - [Git](Git)
 - [Configurações do VS Code](Configurações-vscode)
 - [Visual Studio Code](https://code.visualstudio.com/)

@@ -101,3 +101,12 @@ npx expo run:android
 O Expo vai compilar todo o código nativo Kotlin/Java, construir o construto do APK, instalar direto no dispositivo e acender a luz verde do servidor Metro. 
 
 **Tudo funcionando de primeira! Abraço coletivo e missão cumprida, Lanterna!**
+
+---
+
+## Relacionados
+
+- [Home](Home)
+- [Build local do APK React Native](Build-Local-ReactNativeMobile)
+- [Configurações do VS Code](Configurações-vscode)
+- [Git](Git)

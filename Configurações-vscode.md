@@ -87,3 +87,4 @@ Não é necessário instalar tudo. O melhor é usar extensões que realmente aju
 - [JavaScript](JavaScript)
 - [PHP](PHP)
 - [SQL](SQL)
+- [HTML](HTML)

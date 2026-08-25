@@ -128,3 +128,11 @@ A IA local pode ser mais lenta dependendo do hardware do computador, mas oferece
 - [SQL](SQL)
 
 > O objetivo aqui não é apenas instalar as ferramentas, mas entender que a IA pode ser explorada de forma prática, visual e acessível, mesmo em computadores pessoais.
+
+## Relacionados
+
+- [Home](Home)
+- [Git](Git)
+- [JavaScript](JavaScript)
+- [PHP](PHP)
+- [SQL](SQL)

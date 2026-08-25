@@ -34,6 +34,13 @@ echo "Olá, $nome!";
 
 > Em PHP, o aprendizado se torna mais forte quando você pratica com listas, tabelas e estruturas repetitivas. Isso ajuda a entender como a lógica se transforma em páginas dinâmicas.
 
+## Relacionados
+
+- [Home](Home)
+- [HTML](HTML)
+- [JavaScript](JavaScript)
+- [SQL](SQL)
+
 ---
 
 # Atividade de laço em PHP

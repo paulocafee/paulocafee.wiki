@@ -32,6 +32,14 @@ Em projetos reais, os dados são armazenados em bancos. O SQL permite:
 
 > A linguagem SQL é fundamental para quem quer trabalhar com sistemas, relatórios, cadastros e aplicações web que dependem de dados.
 
+## Relacionados
+
+- [Home](Home)
+- [HTML](HTML)
+- [JavaScript](JavaScript)
+- [PHP](PHP)
+- [Git](Git)
+
 ---
 
 # 50 Respostas SQL (Apenas SELECT, WHERE, LIKE, JOIN, ORDER BY)
