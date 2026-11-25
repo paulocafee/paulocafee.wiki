@@ -109,6 +109,7 @@ const linguagens = ["HTML", "CSS", "JavaScript"];
 console.log(linguagens.includes("JavaScript")); // Saída: true
 console.log(linguagens.includes("Python"));     // Saída: false
 ```
+> Dica: a função `includes()` pode ser usada junto a `string`
 
 ### `.indexOf()` — Retorna o índice da primeira ocorrência do item (ou `-1` se não encontrar)
 ```javascript
